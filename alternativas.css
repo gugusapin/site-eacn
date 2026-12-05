@@ -1,0 +1,115 @@
+
+body {
+    margin: 0;
+    background: black;
+    color: #ddd;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    height: 33px;
+    text-align: center;
+    border-bottom: 2px solid #b52c34;
+    position: relative;
+    padding: 0 45px;
+}
+
+header h1 {
+    color: #ed4148;
+    font-size: 23px;
+    margin: 5px 0;
+}
+
+.casa {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 42px;
+    height: 33px;
+    color: #ed4148;
+    text-decoration: none;
+    font-size: 27px;
+    border-right: 2px solid #aaa;
+    text-align: center;
+}
+
+main > h2 {
+    background: #050505;
+    font-size: 18px;
+    font-weight: normal;
+    padding: 10px 0 10px 10.5%;
+    margin: 0;
+    border-bottom: 2px solid #b52c34;
+}
+
+.item {
+    min-height: 250px;
+    padding: 18px 11%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    background: linear-gradient(to right, #080808, #484848);
+    border-bottom: 2px solid #b52c34;
+}
+
+.item.invertido {
+    flex-direction: row-reverse;
+    background: linear-gradient(to right, #484848, #080808);
+}
+
+article {
+    width: 48%;
+    max-width: 390px;
+    text-align: center;
+}
+
+article h3 {
+    font-size: 20px;
+    font-weight: normal;
+    margin: 0 0 5px;
+}
+
+article p {
+    font-size: 20px;
+    line-height: 1.45;
+    margin: 0;
+    text-align: justify;
+}
+
+.item img {
+    width: 300px;
+    height: 200px;
+    object-fit: contain;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px 40px;
+}
+
+footer h2 {
+    font-size: 23px;
+    margin: 0 0 28px;
+}
+
+aside {
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+    margin: auto;
+    padding: 18px 28px 14px;
+    border: 2px solid #e53a43;
+    border-radius: 13px;
+}
+
+aside p {
+    font-size: 15px;
+    line-height: 1.45;
+    margin: 0 0 27px;
+}
+
+aside p:last-child {
+    margin-bottom: 0;
+}
+

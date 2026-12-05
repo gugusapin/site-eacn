@@ -1,0 +1,138 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #000;
+}
+
+body {
+  margin: 0;
+  background: #000;
+  color: #eee;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+.topo {
+  min-height: 58px;
+  display: grid;
+  grid-template-columns: 64px 1fr 64px;
+  align-items: center;
+  border-bottom: 2px solid #ff3838;
+}
+
+.topo h1 {
+  margin: 0;
+  color: #ff3838;
+  text-align: center;
+  font-size: 1.8rem;
+}
+
+.home {
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-right: 2px solid #eee;
+}
+
+.home svg {
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: #ff3838;
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+main {
+  width: 100%;
+}
+
+.secao h2 {
+  margin: 0;
+  padding: 14px 20%;
+  border-bottom: 2px solid #ff3838;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.caixa {
+  border: 2px solid #ff3838;
+  border-radius: 18px;
+  padding: 15px;
+  text-align: center;
+  line-height: 1.4;
+  font-size: 1rem;
+}
+
+.caixa a,
+footer a {
+  color: inherit;
+}
+
+.resumo {
+  width: 84%;
+  margin: 24px auto;
+}
+
+.grade {
+  display: grid;
+  align-items: center;
+  gap: 24px;
+  width: 86%;
+  margin: 24px auto;
+}
+
+.mortalidade {
+  grid-template-columns: 1.4fr 0.95fr;
+}
+
+.destaque-menor {
+  padding: 12px;
+  font-size: 0.95rem;
+}
+
+.saude-mental {
+  border-top: 2px solid #ff3838;
+  margin-top: 16px;
+}
+
+.saude-mental h2 {
+  padding-left: 12%;
+}
+
+.mental {
+  grid-template-columns: 1fr 1fr;
+  width: 84%;
+}
+
+.prevalencia {
+  margin-top: 24px;
+  margin-bottom: 50px;
+}
+
+footer {
+  border-top: 2px solid #ff3838;
+  padding: 12px 4% 24px;
+  font-size: 0.72rem;
+}
+
+footer h3 {
+  margin: 8px 0 18px;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+footer ol {
+  margin: 0;
+  padding-left: 24px;
+}
+
+footer li {
+  padding-left: 8px;
+  line-height: 1.35;
+}
